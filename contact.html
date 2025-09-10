@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Delicious Bites</title>
+  <link rel="stylesheet" href="contact.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">🍴 Delicious Bites</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="reserve.html" class="btn-reserve">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Contact Us</h1>
+      <p>We’re here to assist you! Reach out with any questions or feedback.</p>
+    </div>
+  </section>
+
+  <section class="content">
+    <h1>Get in Touch</h1>
+    <p class="section-subtitle">We’d love to hear from you. Send us a message or visit us today!</p>
+    <div class="contact-container">
+      <div class="contact-form">
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" required placeholder="Enter your full name">
+          </div>
+          <div class="form-group">
+            <label for="email">Email:</label>
+            <input type="email" id="email" required placeholder="Enter your email">
+          </div>
+          <div class="form-group">
+            <label for="phone">Phone Number:</label>
+            <input type="tel" id="phone" placeholder="Enter your phone number">
+          </div>
+          <div class="form-group">
+            <label for="message">Message:</label>
+            <textarea id="message" required placeholder="Your message"></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="response" class="response"></p>
+      </div>
+      <div class="contact-info">
+        <h3>Visit Us</h3>
+        <p>123 Flavor Street, Food City, FC 12345</p>
+        <p>Email: <a href="mailto:info@deliciousbites.com">info@deliciousbites.com</a></p>
+        <p>Phone: <a href="tel:+1234567890">(123) 456-7890</a></p>
+        <h3>Hours</h3>
+        <p>Mon-Fri: 11 AM - 10 PM</p>
+        <p>Sat-Sun: 10 AM - 11 PM</p>
+        <h3>Find Us</h3>
+        <div class="map-placeholder">
+          <img src="map.png" alt="Map Placeholder" class="map-image">
+        </div>
+        <h3>Connect With Us</h3>
+        <div class="social-icons">
+          <a href="#" class="social-icon"><img src="https://img.icons8.com/ios-filled/50/ffffff/facebook-new.png" alt="Facebook"></a>
+          <a href="#" class="social-icon"><img src="https://img.icons8.com/ios-filled/50/ffffff/instagram-new.png" alt="Instagram"></a>
+          <a href="#" class="social-icon"><img src="https://img.icons8.com/ios-filled/50/ffffff/twitter.png" alt="Twitter"></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h1>Frequently Asked Questions</h1>
+    <p class="section-subtitle">Find answers to common questions about dining with us.</p>
+    <div class="faq-container">
+      <div class="faq-item">
+        <h3 class="faq-question">What are your dining hours?</h3>
+        <div class="faq-answer">
+          <p>We are open Monday to Friday from 11 AM to 10 PM, and Saturday to Sunday from 10 AM to 11 PM.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">Do you offer vegetarian or gluten-free options?</h3>
+        <div class="faq-answer">
+          <p>Yes, we have a variety of vegetarian and gluten-free dishes. Check our menu for options marked with tags.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <h3 class="faq-question">Can I make a reservation for a large group?</h3>
+        <div class="faq-answer">
+          <p>Absolutely! We accommodate groups of up to 10 guests through our online reservation form. For larger parties, please contact us directly.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reservation">
+    <h1>Book Your Table Today</h1>
+    <p>Join us for an unforgettable dining experience.</p>
+    <a href="reserve.html" class="btn">Reserve Now</a>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Delicious Bites</h3>
+        <p>DHA Phase 6, Shahbaz Commercial</p>
+        <p>Email: info@deliciousbites.com</p>
+        <p>Phone: +92 304 456-7890</p>
+      </div>
+      <div class="footer-section">
+        <h3>Hours</h3>
+        <p>Mon-Fri: 11 AM - 10 PM</p>
+        <p>Sat-Sun: 10 AM - 11 PM</p>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <p><a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a></p>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 Delicious Bites Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="contact.js"></script>
+</body>
+</html>

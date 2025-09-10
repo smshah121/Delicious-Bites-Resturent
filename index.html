@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Delicious Bites - Premium Dining</title>
+  <link rel="stylesheet" href="index.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">🍴 Delicious Bites</h1>
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="reserve.html" class="btn-reserve">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Elevate Your Dining Experience</h1>
+      <p>Indulge in exquisite cuisine crafted with passion at Delicious Bites.</p>
+      <a href="reserve.html" class="btn">Reserve Your Table</a>
+    </div>
+  </section>
+
+  <section class="chef-special">
+    <h1>Chef's Special</h1>
+    <p class="section-subtitle">Savor the artistry of our culinary creations.</p>
+    <div class="special-container">
+      <div class="special-card">
+        <img src="chef.png" alt="Truffle Risotto" class="special-image">
+        <h3>Truffle Risotto</h3>
+        <p>$28 - Creamy Arborio rice with black truffle and parmesan.</p>
+        <a href="menu.html" class="btn">View Full Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="content">
+    <h1>Signature Dishes</h1>
+    <p class="section-subtitle">A taste of our finest offerings.</p>
+    <div class="menu-category">
+      <h2>Starters</h2>
+      <div class="menu-items">
+        <div class="card">
+          <h3>Caprese Salad</h3>
+          <p>$8 - Fresh tomatoes, mozzarella, basil, and balsamic glaze.</p>
+        </div>
+        <div class="card">
+          <h3>Stuffed Mushrooms</h3>
+          <p>$10 - Cremini mushrooms with garlic-herb cream cheese.</p>
+        </div>
+        <div class="card">
+          <h3>Shrimp Cocktail</h3>
+          <p>$12 - Chilled shrimp with zesty cocktail sauce.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h2>Main Courses</h2>
+      <div class="menu-items">
+        <div class="card">
+          <h3>Grilled Chicken Breast</h3>
+          <p>$18 - Juicy chicken with roasted vegetables and herb sauce.</p>
+        </div>
+        <div class="card">
+          <h3>Pan-Seared Salmon</h3>
+          <p>$22 - Fresh salmon with lemon-dill sauce and quinoa.</p>
+        </div>
+        <div class="card">
+          <h3>Veggie Supreme Pizza</h3>
+          <p>$14 - Fresh veggies, mozzarella, and house-made marinara.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h2>Desserts</h2>
+      <div class="menu-items">
+        <div class="card">
+          <h3>Chocolate Lava Cake</h3>
+          <p>$7 - Warm chocolate cake with a molten center and ice cream.</p>
+        </div>
+        <div class="card">
+          <h3>Crème Brûlée</h3>
+          <p>$6 - Creamy custard with a caramelized sugar crust.</p>
+        </div>
+        <div class="card">
+          <h3>Berry Cheesecake</h3>
+          <p>$8 - Creamy cheesecake with fresh mixed berries.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="gallery">
+    <h1>Our Ambiance</h1>
+    <p class="section-subtitle">Experience the elegance and warmth of Delicious Bites.</p>
+    <div class="gallery-container">
+      <div class="gallery-item">
+        <img src="amb1.png" alt="Restaurant Interior">
+      </div>
+      <div class="gallery-item">
+        <img src="amb2.png" alt="Dining Area">
+      </div>
+      <div class="gallery-item">
+        <img src="amb3.png" alt="Outdoor Seating">
+      </div>
+    </div>
+  </section>
+
+  <section class="events">
+    <h1>Special Events</h1>
+    <p class="section-subtitle">Join us for exclusive dining experiences.</p>
+    <div class="events-container">
+      <div class="event-card">
+        <h3>Wine Tasting Night</h3>
+        <p>October 15, 2025 | 7 PM</p>
+        <p>Explore a curated selection of fine wines paired with our chef’s creations.</p>
+        <a href="reserve.html" class="btn">Book Now</a>
+      </div>
+      <div class="event-card">
+        <h3>Chef’s Table Experience</h3>
+        <p>November 5, 2025 | 6 PM</p>
+        <p>An intimate dining experience with a custom 5-course menu.</p>
+        <a href="reserve.html" class="btn">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="newsletter">
+    <h1>Stay in the Loop</h1>
+    <p class="section-subtitle">Subscribe to our newsletter for exclusive offers and updates.</p>
+    <div class="newsletter-form">
+      <input type="email" id="newsletter-email" placeholder="Enter your email" required>
+      <button class="btn" onclick="subscribeNewsletter()">Subscribe</button>
+    </div>
+    <p id="newsletter-response"></p>
+  </section>
+
+  <section class="reservation">
+    <h1>Reserve Your Experience</h1>
+    <p>Join us for an unforgettable dining journey.</p>
+    <a href="reserve.html" class="btn">Reserve Now</a>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Delicious Bites</h3>
+        <p>123 Flavor Street, Food City, FC 12345</p>
+        <p>Email: info@deliciousbites.com</p>
+        <p>Phone: (123) 456-7890</p>
+      </div>
+      <div class="footer-section">
+        <h3>Hours</h3>
+        <p>Mon-Fri: 11 AM - 10 PM</p>
+        <p>Sat-Sun: 10 AM - 11 PM</p>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <p><a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a></p>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 Delicious Bites Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

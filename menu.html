@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu - Delicious Bites</title>
+  <link rel="stylesheet" href="menu.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <nav>
+      <h1 class="logo">🍴 Delicious Bites</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="reserve.html" class="btn-reserve">Reserve a Table</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Our Culinary Masterpieces</h1>
+      <p>Explore a symphony of flavors crafted with the finest ingredients.</p>
+    </div>
+  </section>
+
+  <section class="chef-special">
+    <h1>Chef's Special</h1>
+    <p class="section-subtitle">Indulge in our exclusive dish of the month.</p>
+    <div class="special-container">
+      <div class="special-card">
+        <img src="chef.png" alt="Truffle Risotto" class="special-image">
+        <h3>Truffle Risotto</h3>
+        <p>$28 - Creamy Arborio rice with black truffle and parmesan.</p>
+        <a href="#menu" class="btn">Explore More</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="content" id="menu">
+    <h1>Delicious Bites Menu</h1>
+    <p class="section-subtitle">Discover our carefully curated selection of dishes.</p>
+
+    <div class="menu-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="vegetarian">Vegetarian</button>
+      <button class="filter-btn" data-filter="gluten-free">Gluten-Free</button>
+    </div>
+
+    <div class="menu-category">
+      <h2>Starters</h2>
+      <div class="menu-items">
+        <div class="card" data-category="vegetarian">
+          <img src="salad.png" alt="Caprese Salad" class="menu-image">
+          <h3>Caprese Salad</h3>
+          <p>$8 - Fresh tomatoes, mozzarella, basil, and balsamic glaze. <span class="tag vegetarian">Vegetarian</span></p>
+        </div>
+        <div class="card">
+          <img src="mushroom.png" alt="Stuffed Mushrooms" class="menu-image">
+          <h3>Stuffed Mushrooms</h3>
+          <p>$10 - Cremini mushrooms filled with garlic-herb cream cheese.</p>
+        </div>
+        <div class="card" data-category="gluten-free">
+          <img src="cocktail.png" alt="Shrimp Cocktail" class="menu-image">
+          <h3>Shrimp Cocktail</h3>
+          <p>$12 - Chilled shrimp with zesty cocktail sauce. <span class="tag gluten-free">Gluten-Free</span></p>
+        </div>
+        <div class="card" data-category="vegetarian">
+          <img src="bruschetta.png" alt="Bruschetta" class="menu-image">
+          <h3>Bruschetta</h3>
+          <p>$9 - Toasted bread topped with diced tomatoes, garlic, and olive oil. <span class="tag vegetarian">Vegetarian</span></p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h2>Main Courses</h2>
+      <div class="menu-items">
+        <div class="card" data-category="vegetarian">
+          <img src="pizza.png" alt="Margherita Pizza" class="menu-image">
+          <h3>Margherita Pizza</h3>
+          <p>$12 - Classic cheese and tomato pizza with fresh basil. <span class="tag vegetarian">Vegetarian</span></p>
+        </div>
+        <div class="card">
+          <img src="Grilledanguscheese.png" alt="Grilled Angus Cheeseburger" class="menu-image">
+          <h3>Grilled Angus Cheeseburger</h3>
+          <p>$14 - Juicy beef patty with cheddar, lettuce, and house sauce.</p>
+        </div>
+        <div class="card">
+          <img src="pasta.png" alt="Pasta Alfredo" class="menu-image">
+          <h3>Pasta Alfredo</h3>
+          <p>$16 - Creamy white sauce with fettuccine and parmesan.</p>
+        </div>
+        <div class="card" data-category="gluten-free">
+          <img src="salmon.png" alt="Grilled Salmon" class="menu-image">
+          <h3>Grilled Salmon</h3>
+          <p>$22 - Pan-seared salmon with lemon-dill sauce and quinoa. <span class="tag gluten-free">Gluten-Free</span></p>
+        </div>
+    </div>
+    </div>
+
+    <div class="menu-category">
+      <h2>Desserts</h2>
+      <div class="menu-items">
+        <div class="card">
+          <img src="lava.png" alt="Chocolate Lava Cake" class="menu-image">
+          <h3>Chocolate Lava Cake</h3>
+          <p>$7 - Warm chocolate cake with a molten center and vanilla ice cream.</p>
+        </div>
+        <div class="card" data-category="gluten-free">
+          <img src="brulee.png" alt="Crème Brûlée" class="menu-image">
+          <h3>Crème Brûlée</h3>
+          <p>$6 - Creamy custard with a caramelized sugar crust. <span class="tag gluten-free">Gluten-Free</span></p>
+        </div>
+        <div class="card">
+          <img src="tiramisu.png" alt="Tiramisu" class="menu-image">
+          <h3>Tiramisu</h3>
+          <p>$8 - Coffee-soaked cake layered with mascarpone cream.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-category">
+      <h2>Beverages</h2>
+      <div class="menu-items">
+        <div class="card" data-category="vegetarian gluten-free">
+          <img src="lemmonade.png" alt="Fresh Lemonade" class="menu-image">
+          <h3>Fresh Lemonade</h3>
+          <p>$4 - House-made lemonade with a hint of mint. <span class="tag vegetarian">Vegetarian</span> <span class="tag gluten-free">Gluten-Free</span></p>
+        </div>
+        <div class="card" data-category="vegetarian">
+          <img src="artism.png" alt="Artisan Coffee" class="menu-image">
+          <h3>Artisan Coffee</h3>
+          <p>$5 - Locally roasted coffee, served hot or iced. <span class="tag vegetarian">Vegetarian</span></p>
+        </div>
+        <div class="card" data-category="vegetarian">
+          <img src="sangria.png" alt="House Sangria" class="menu-image">
+          <h3>House Sangria</h3>
+          <p>$7 - Red or white sangria with fresh fruit. <span class="tag vegetarian">Vegetarian</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reservation">
+    <h1>Book Your Table Today</h1>
+    <p>Join us for an unforgettable dining experience.</p>
+    <a href="reserve.html" class="btn">Reserve Now</a>
+  </section>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Delicious Bites</h3>
+        <p>123 Flavor Street, Food City, FC 12345</p>
+        <p>Email: info@deliciousbites.com</p>
+        <p>Phone: (123) 456-7890</p>
+      </div>
+      <div class="footer-section">
+        <h3>Hours</h3>
+        <p>Mon-Fri: 11 AM - 10 PM</p>
+        <p>Sat-Sun: 10 AM - 11 PM</p>
+      </div>
+      <div class="footer-section">
+        <h3>Follow Us</h3>
+        <p><a href="#">Facebook</a> | <a href="#">Instagram</a> | <a href="#">Twitter</a></p>
+      </div>
+    </div>
+    <p class="footer-bottom">&copy; 2025 Delicious Bites Restaurant. All rights reserved.</p>
+  </footer>
+
+  <script src="menuscript.js"></script>
+</body>
+</html>
